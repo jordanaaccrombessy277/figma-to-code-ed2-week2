@@ -6,13 +6,9 @@ function PaymentConfirmationPage() {
 
   const {clearCart} = useContext(CartContext)
 
-  const handleClearCart = () => {
-    clearCart();
- }
-
  useEffect(()=>{
-    handleClearCart()
- }, [])
+    clearCart()
+ }, [clearCart])
 
   return (
     <div className='p-6 md:px-16 flex flex-wrap justify-center lg:h-screen h-auto'>
